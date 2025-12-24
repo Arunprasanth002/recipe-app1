@@ -2,8 +2,11 @@ import React, { useEffect, useState } from "react";
 import { fetchRecipes, fetchRecipesById } from "./utils/Api";
 import Loader from "./components/loader/Loader";
 import Header from "./components/header/Header";
-
-
+import Search from "./components/search/Search";
+import Circus from "./components/circus/Circus";
+import { Useste } from "./components/circus/Useste";
+import { Selecting } from "./components/selecting/Selecting";
+import Summa from "./components/summa/Summa";
 const App = () => {
 
   const [recipes, setRecipes] = useState([]);
@@ -33,14 +36,12 @@ useEffect(() => {
 
   return <div>
    <Header title={"Recipe App"} />
+   <Selecting recipes={recipes}/>
+   <Circus/>
+{/* 
+   <Summa recipes={recipes}/> */}
 
-
-
-    { loading ?  <Loader name={'React App is Loading'} /> :  recipes.map((data,index) => (
-        <h3 key={index} >{data.title}</h3>
-      ))}
-
-      {/* <h3> {recipes.title} </h3> */}
+      {/* <Useste/> */}
 
   </div>;
 };

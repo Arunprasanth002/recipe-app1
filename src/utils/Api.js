@@ -22,7 +22,6 @@ export const fetchRecipes = async () => {
   return data;
 };
 
-
 export const fetchRecipesById = async (id) => {
   const url = `${BASE_URL}${END_POINTS.recipesId.replace(':id',id)}`;
  

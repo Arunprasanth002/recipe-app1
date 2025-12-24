@@ -1,0 +1,90 @@
+.ori{
+    background-color: bisque;
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    padding: 10px;
+
+}
+
+.innercard:hover{
+  transform: translateX(-3px);
+  box-shadow: 2px 0 10px black;
+    
+}
+.innercard{
+    border-radius: 10px;
+    padding: 5px;
+    height: 14.5rem;
+    width: 14rem;
+    background-color: white;
+    box-shadow: 1px 0 6px black;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;  
+    transition: transform 0.3s ease;
+    margin-top: 10px;
+    }
+        .imge{
+            height: 9rem;
+            width: 13.2rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+            overflow: hidden;
+        }
+    .title{
+        color: red; 
+        margin: 0px;
+        padding: 5px 0;
+    }
+    .subtitle{
+        margin: 0px;
+        padding:-10px 0px;
+        display: flex;
+        flex-direction: row;
+
+        .tag{
+            padding: 3px 6px;
+            margin-right: 10px;
+            font-size: small;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .level{
+            background-color: green;
+        }
+        .time{
+            background-color: blue;
+        }
+        .veg{
+            background-color: gray;
+        }
+      
+    }
+@media(min-width:700px){
+    .innercard{
+    border-radius: 10px;
+    padding: 5px;
+    height: 18.5rem;
+    width: 18rem;
+    }
+            .imge{
+            height: 13.5rem;
+            width: 17.2rem;
+
+        }
+    .tag{
+        font-size: large;
+        padding: 10px;
+    }
+            .level{
+            background-color: green;
+            font-size: large;
+        }
+    
+}
+

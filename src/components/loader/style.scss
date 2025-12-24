@@ -17,25 +17,35 @@
     height: 50px;
     border-radius: 50%;
     border: 5px solid black;
-    border-top: 5px solid rgb(135, 135, 180);
-    animation: spin 1s linear infinite;
+    border-top: white;
+    animation: spin 2s linear infinite;
     
 }
 
 .title {
-    margin-top: 80px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
     font-weight: bold;
     width: 500px;
-    text-align: start;
 
 }
 
 @keyframes spin {
     0%{
-        transform: rotate(0 deg);
+        transform: rotate(0deg);
     }
+    30%{
+        transform: rotate(90deg);
+    }
+    60%{
+        transform: rotate(180deg);
+    }
+
     100% {
-        transform: rotate(360 deg);
+        transform: rotate(360deg);
     }
 }
 

@@ -1,0 +1,13 @@
+.card-container {
+  display: flex;
+  flex-direction: row;   
+  flex-wrap: wrap;      
+  gap: 10px;
+}
+
+.maincard {
+  background-color: bisque;
+  height: 18rem;
+  width: 18rem;
+  display: flex;
+}
